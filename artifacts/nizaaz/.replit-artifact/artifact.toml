@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Nizaaz - Attar & Perfume Brand"
+version = "1.0.0"
+id = "artifacts/nizaaz"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25336
+
+[services.development]
+run = "pnpm --filter @workspace/nizaaz run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/nizaaz", "run", "build" ]
+publicDir = "artifacts/nizaaz/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25336"
+BASE_PATH = "/"

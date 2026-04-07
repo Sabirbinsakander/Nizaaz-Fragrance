@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "5OZMnXM3fs70ALUG_eI1S"
+uri = "file://artifacts/nizaaz/public/images/hero-bg.png"
+type = "image"
+title = "Hero background image"
+
+[[generated]]
+id = "U34-doPvrwTYoWRbgs3YB"
+uri = "file://artifacts/nizaaz/public/images/products/attar-1.png"
+type = "image"
+title = "Attar rose oud"
+
+[[generated]]
+id = "JQkyT42B_Piq8XNekZeoL"
+uri = "file://artifacts/nizaaz/public/images/products/attar-2.png"
+type = "image"
+title = "Attar amber musk"
+
+[[generated]]
+id = "34pj5nP87o0Z7fU0K-jyi"
+uri = "file://artifacts/nizaaz/public/images/products/attar-3.png"
+type = "image"
+title = "Attar jasmine saffron"
+
+[[generated]]
+id = "KVJ8y5bzV9vZWrHIWbvMZ"
+uri = "file://artifacts/nizaaz/public/images/products/attar-4.png"
+type = "image"
+title = "Attar sandalwood"
+
+[[generated]]
+id = "_kmy1Jbn4hj9PTXdZ1xmk"
+uri = "file://artifacts/nizaaz/public/images/products/perfume-1.png"
+type = "image"
+title = "Perfume nizaaz noir"
+
+[[generated]]
+id = "0d9oerg-ftqkD6bfxMBPs"
+uri = "file://artifacts/nizaaz/public/images/products/perfume-2.png"
+type = "image"
+title = "Perfume saffron dreams"
+
+[[generated]]
+id = "_yV7eRrVIhbz04ppMWqBj"
+uri = "file://artifacts/nizaaz/public/images/products/perfume-3.png"
+type = "image"
+title = "Perfume oud royale"
+
+[[generated]]
+id = "oS6zuid7zl0l2p_Pv20_a"
+uri = "file://artifacts/nizaaz/public/images/products/perfume-4.png"
+type = "image"
+title = "Perfume arabian nights"
